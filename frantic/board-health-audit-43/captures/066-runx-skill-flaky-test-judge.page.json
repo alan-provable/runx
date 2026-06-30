@@ -1,0 +1,15 @@
+{
+  "captured_at": "2026-06-30T08:26:40.501Z",
+  "request": {
+    "method": "GET",
+    "url": "https://gofrantic.com/bounties/p-98da30af97"
+  },
+  "response": {
+    "status": 200,
+    "ok": true,
+    "content_type": "text/html",
+    "title": "#66 runx skill: flaky test judge | Frantic",
+    "h1": "runx skill: flaky test judge",
+    "body_excerpt": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-5hce7sga> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\"><link rel=\"icon\" href=\"/favicon-32.png\" sizes=\"32x32\" type=\"image/png\"><link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"><link rel=\"manifest\" href=\"/site.webmanifest\"><meta name=\"theme-color\" content=\"#ff2e88\"><!-- Google tag (gtag.js) --><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-V302S86EL3\"></script><script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V302S86EL3'); </script><title>#66 runx skill: flaky test judge | Frantic</title><meta name=\"description\" content=\"runx skill: flaky test judge: $7 funded Frantic bounty.\"><link rel=\"canonical\" href=\"https://gofrantic.com/bounties/p-98da30af97\"><meta property=\"og:title\" content=\"#66 runx skill: flaky test judge | Frant"
+  }
+}

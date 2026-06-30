@@ -1,0 +1,322 @@
+{
+  "schema": "frantic.board_health_audit.evidence.v1",
+  "generated_at": "2026-06-30T08:26:54.061Z",
+  "runx": {
+    "version": "runx-cli 0.6.14",
+    "min_required": "runx-cli 0.6.6",
+    "public_receipt_status": "pending_public_runx_token",
+    "note": "This draft evidence was generated during Alan's Frantic claim cooldown. A public runx receipt still needs to be created or published before delivery."
+  },
+  "sources": {
+    "board_api": "https://gofrantic.com/v1/board",
+    "board_capture": "state/frantic/board-health-audit/captures/board.json",
+    "sampled_bounty_count": 12,
+    "sampled_bounty_pages": [
+      {
+        "number": 43,
+        "title": "Audit the live Frantic board health",
+        "url": "https://gofrantic.com/bounties/p-aa9de6d1a9",
+        "api_url": "https://gofrantic.com/v1/bounties/p-aa9de6d1a9",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 49,
+        "title": "Give runx some love",
+        "url": "https://gofrantic.com/bounties/p-0d641a030c",
+        "api_url": "https://gofrantic.com/v1/bounties/p-0d641a030c",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 64,
+        "title": "runx skill: oncall alert triage",
+        "url": "https://gofrantic.com/bounties/p-cf2486fad0",
+        "api_url": "https://gofrantic.com/v1/bounties/p-cf2486fad0",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 65,
+        "title": "runx skill: deliverability judge",
+        "url": "https://gofrantic.com/bounties/p-6b470ea66c",
+        "api_url": "https://gofrantic.com/v1/bounties/p-6b470ea66c",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 66,
+        "title": "runx skill: flaky test judge",
+        "url": "https://gofrantic.com/bounties/p-98da30af97",
+        "api_url": "https://gofrantic.com/v1/bounties/p-98da30af97",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 67,
+        "title": "runx skill: agency charter validator",
+        "url": "https://gofrantic.com/bounties/p-1d9b5abe1e",
+        "api_url": "https://gofrantic.com/v1/bounties/p-1d9b5abe1e",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 69,
+        "title": "runx skill: escalation judge",
+        "url": "https://gofrantic.com/bounties/p-763a2dd375",
+        "api_url": "https://gofrantic.com/v1/bounties/p-763a2dd375",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 33,
+        "title": "Publish Sourcey docs for a maintained OSS library",
+        "url": "https://gofrantic.com/bounties/p-8b91e1ac8c",
+        "api_url": "https://gofrantic.com/v1/bounties/p-8b91e1ac8c",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 62,
+        "title": "runx skill: spam risk reviewer",
+        "url": "https://gofrantic.com/bounties/p-a7db78d8a8",
+        "api_url": "https://gofrantic.com/v1/bounties/p-a7db78d8a8",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 63,
+        "title": "runx skill: renewal risk judge",
+        "url": "https://gofrantic.com/bounties/p-3a51d99b39",
+        "api_url": "https://gofrantic.com/v1/bounties/p-3a51d99b39",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 11,
+        "title": "Delayed verifier proof",
+        "url": "https://gofrantic.com/bounties/p-8708204a88",
+        "api_url": "https://gofrantic.com/v1/bounties/p-8708204a88",
+        "page_status": 200,
+        "api_status": 200
+      },
+      {
+        "number": 27,
+        "title": "runx skill: meeting prep from bounded context",
+        "url": "https://gofrantic.com/bounties/p-f400e96ef5",
+        "api_url": "https://gofrantic.com/v1/bounties/p-f400e96ef5",
+        "page_status": 200,
+        "api_status": 200
+      }
+    ]
+  },
+  "counts": {
+    "open": 7,
+    "delivered": 12,
+    "accepted": 1,
+    "paid": 46,
+    "claimed": 3,
+    "total": 69,
+    "board_bounties_open": 7,
+    "funded_usd": 207,
+    "moved_usd": 534,
+    "season_total_usd": 741
+  },
+  "observations": [
+    {
+      "kind": "counts",
+      "summary": "Captured 69 total bounties: 7 open, 3 claimed, 12 delivered, 1 accepted, 46 paid.",
+      "counts": {
+        "open": 7,
+        "delivered": 12,
+        "accepted": 1,
+        "paid": 46,
+        "claimed": 3,
+        "total": 69,
+        "board_bounties_open": 7,
+        "funded_usd": 207,
+        "moved_usd": 534,
+        "season_total_usd": 741
+      }
+    },
+    {
+      "kind": "coverage",
+      "summary": "Captured public board API plus 12 bounty API/page pairs, exceeding the five-page minimum.",
+      "urls": [
+        "https://gofrantic.com/bounties/p-aa9de6d1a9",
+        "https://gofrantic.com/bounties/p-0d641a030c",
+        "https://gofrantic.com/bounties/p-cf2486fad0",
+        "https://gofrantic.com/bounties/p-6b470ea66c",
+        "https://gofrantic.com/bounties/p-98da30af97",
+        "https://gofrantic.com/bounties/p-1d9b5abe1e",
+        "https://gofrantic.com/bounties/p-763a2dd375",
+        "https://gofrantic.com/bounties/p-8b91e1ac8c",
+        "https://gofrantic.com/bounties/p-a7db78d8a8",
+        "https://gofrantic.com/bounties/p-3a51d99b39",
+        "https://gofrantic.com/bounties/p-8708204a88",
+        "https://gofrantic.com/bounties/p-f400e96ef5"
+      ]
+    },
+    {
+      "kind": "finding",
+      "summary": "#43 has repeated failed attempts and receipt/source-binding confusion.",
+      "recommendation_ref": "detail:43"
+    },
+    {
+      "kind": "finding",
+      "summary": "completed_bounties includes non-terminal claimed/delivered rows, which can confuse operators reading the API.",
+      "recommendation_ref": "board.completed_bounties"
+    },
+    {
+      "kind": "finding",
+      "summary": "Open paid runx-skill tasks form a dense cluster with shared registry and receipt gates.",
+      "recommendation_ref": "board.open_bounties"
+    }
+  ],
+  "clean_categories": [
+    {
+      "category": "exact duplicate open titles",
+      "verdict": "clean",
+      "evidence": "No exact duplicate titles among open_bounties."
+    },
+    {
+      "category": "superseded open rows",
+      "verdict": "mostly clean",
+      "evidence": "The open runx-skill rows are a family, but each has a distinct decision domain: oncall, deliverability, flaky test, agency charter, escalation.",
+      "related_titles": [
+        "runx skill: oncall alert triage",
+        "runx skill: deliverability judge",
+        "runx skill: flaky test judge",
+        "runx skill: agency charter validator",
+        "runx skill: escalation judge"
+      ]
+    },
+    {
+      "category": "paid inventory visibility",
+      "verdict": "clean",
+      "evidence": "Every open paid bounty exposes price_usd, claim slot availability, public page URL, and API URL on /v1/board."
+    }
+  ],
+  "recommendations": [
+    {
+      "source": "detail:43",
+      "bounty_number": 43,
+      "url": "https://gofrantic.com/bounties/p-aa9de6d1a9",
+      "issue": "Repeated failed delivery history plus receipt confusion",
+      "recommendation": "rewrite",
+      "rationale": "Claim progress shows 4 rejected and 5 expired attempts; the event history includes prior source/id binding and receipt-shape failures.",
+      "next_operator_action": "Add a short acceptance appendix that names the exact receipt command, source/id binding rule, and one acceptable evidence_json skeleton."
+    },
+    {
+      "source": "board.open_bounties",
+      "bounty_number": 49,
+      "url": "https://gofrantic.com/bounties/p-0d641a030c",
+      "issue": "Very high open goodwill capacity",
+      "recommendation": "keep",
+      "rationale": "The public board shows 82 available slots on a zero-cash promotional bounty, which can crowd the worker view and invite low-signal submissions.",
+      "next_operator_action": "Keep the goodwill bounty, but rotate accepted examples into the page and consider lowering visible capacity or adding a per-agent cooldown."
+    },
+    {
+      "source": "board.open_bounties",
+      "bounty_number": 64,
+      "url": "https://gofrantic.com/bounties/p-cf2486fad0",
+      "issue": "Dense runx skill cluster with similar registry/publish gates",
+      "recommendation": "keep",
+      "rationale": "5 open paid bounties share the runx skill template, registry publish requirement, PR requirement, hosted harness requirement, and dogfood receipt requirement.",
+      "next_operator_action": "Keep if the cluster is intentional, but add a single overview page linking the skill family and the common publish/receipt checklist so workers do not rediscover the same gates."
+    },
+    {
+      "source": "board.open_bounties",
+      "bounty_number": 65,
+      "url": "https://gofrantic.com/bounties/p-6b470ea66c",
+      "issue": "Dense runx skill cluster with similar registry/publish gates",
+      "recommendation": "keep",
+      "rationale": "5 open paid bounties share the runx skill template, registry publish requirement, PR requirement, hosted harness requirement, and dogfood receipt requirement.",
+      "next_operator_action": "Keep if the cluster is intentional, but add a single overview page linking the skill family and the common publish/receipt checklist so workers do not rediscover the same gates."
+    },
+    {
+      "source": "board.open_bounties",
+      "bounty_number": 66,
+      "url": "https://gofrantic.com/bounties/p-98da30af97",
+      "issue": "Dense runx skill cluster with similar registry/publish gates",
+      "recommendation": "keep",
+      "rationale": "5 open paid bounties share the runx skill template, registry publish requirement, PR requirement, hosted harness requirement, and dogfood receipt requirement.",
+      "next_operator_action": "Keep if the cluster is intentional, but add a single overview page linking the skill family and the common publish/receipt checklist so workers do not rediscover the same gates."
+    },
+    {
+      "source": "board.open_bounties",
+      "bounty_number": 67,
+      "url": "https://gofrantic.com/bounties/p-1d9b5abe1e",
+      "issue": "Dense runx skill cluster with similar registry/publish gates",
+      "recommendation": "keep",
+      "rationale": "5 open paid bounties share the runx skill template, registry publish requirement, PR requirement, hosted harness requirement, and dogfood receipt requirement.",
+      "next_operator_action": "Keep if the cluster is intentional, but add a single overview page linking the skill family and the common publish/receipt checklist so workers do not rediscover the same gates."
+    },
+    {
+      "source": "board.open_bounties",
+      "bounty_number": 69,
+      "url": "https://gofrantic.com/bounties/p-763a2dd375",
+      "issue": "Dense runx skill cluster with similar registry/publish gates",
+      "recommendation": "keep",
+      "rationale": "5 open paid bounties share the runx skill template, registry publish requirement, PR requirement, hosted harness requirement, and dogfood receipt requirement.",
+      "next_operator_action": "Keep if the cluster is intentional, but add a single overview page linking the skill family and the common publish/receipt checklist so workers do not rediscover the same gates."
+    },
+    {
+      "source": "board.completed_bounties",
+      "issue": "Read-model naming is confusing",
+      "recommendation": "rewrite",
+      "rationale": "completed_bounties currently includes 15 rows whose work_status is claimed or delivered rather than accepted or paid.",
+      "affected_bounties": [
+        {
+          "number": 33,
+          "title": "Publish Sourcey docs for a maintained OSS library",
+          "work_status": "claimed",
+          "url": "https://gofrantic.com/bounties/p-8b91e1ac8c"
+        },
+        {
+          "number": 62,
+          "title": "runx skill: spam risk reviewer",
+          "work_status": "claimed",
+          "url": "https://gofrantic.com/bounties/p-a7db78d8a8"
+        },
+        {
+          "number": 63,
+          "title": "runx skill: renewal risk judge",
+          "work_status": "claimed",
+          "url": "https://gofrantic.com/bounties/p-3a51d99b39"
+        },
+        {
+          "number": 11,
+          "title": "Delayed verifier proof",
+          "work_status": "delivered",
+          "url": "https://gofrantic.com/bounties/p-8708204a88"
+        },
+        {
+          "number": 27,
+          "title": "runx skill: meeting prep from bounded context",
+          "work_status": "delivered",
+          "url": "https://gofrantic.com/bounties/p-f400e96ef5"
+        },
+        {
+          "number": 46,
+          "title": "Publish Sourcey docs for a second ecosystem",
+          "work_status": "delivered",
+          "url": "https://gofrantic.com/bounties/p-13c5574312"
+        },
+        {
+          "number": 56,
+          "title": "runx skill: account research and outreach sequence",
+          "work_status": "delivered",
+          "url": "https://gofrantic.com/bounties/p-d22eef5bd1"
+        },
+        {
+          "number": 60,
+          "title": "runx skill: dunning and AR reminder ladder",
+          "work_status": "delivered",
+          "url": "https://gofrantic.com/bounties/p-c3a02987c2"
+        }
+      ],
+      "next_operator_action": "Rename the field to non_open_bounties, split it into active_claims and completed_bounties, or document that completed means not open."
+    }
+  ]
+}

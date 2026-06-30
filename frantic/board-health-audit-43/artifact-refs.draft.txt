@@ -1,0 +1,4 @@
+public_url=<publish report.md and use its public URL>
+evidence_json=<publish evidence.json and use its public URL>
+receipt_ref=<pending public runx receipt>
+report=<publish report.md and use its public URL>
